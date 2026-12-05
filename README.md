@@ -7,7 +7,7 @@
 **Nonlinear and world model control in microseconds.**
 
 μMPC compiles learned Koopman dynamics into compact, action-only quadratic
-programs. Precomputed operators make online primal-dual iterations simple:
+programs. Precomputed operators make online primal-dual iterations simple
 matrix-vector products and projections.
 
 Pretrained models and examples for quadrotor control and visual rope manipulation.
