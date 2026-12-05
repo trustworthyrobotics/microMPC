@@ -30,8 +30,6 @@ uv pip install --no-deps -e third_party/stable-pretraining
 uv pip install --no-deps -e .
 ```
 
-Prefer pip? Replace `uv pip` with `python -m pip` after activating the environment.
-
 ## Run
 
 Quadrotor: nominal control, obstacle avoidance, and multi-robot planning.
