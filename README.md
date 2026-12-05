@@ -86,7 +86,7 @@ Third-party robot assets retain their [license](examples/rope_manipulation/share
 ## Cite
 
 ```bibtex
-@misc{nath2026mumpcmicrosecondscalenonlinearworld,
+@misc{nath2026mumpc,
   title={$\mu$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation},
   author={Devesh Nath and Glen Chou},
   year={2026},
